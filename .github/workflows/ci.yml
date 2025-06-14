@@ -14,9 +14,11 @@ jobs:
       - name: Checkout repo
         uses: actions/checkout@v3
 
-      - name: Build and Run
+      - name: Build
         run: |
           make clean
           make
-          make run
+
+      - name: Run tetris and exit with menu input
+        run: echo 4 | ./tetris
 
