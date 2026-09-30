@@ -6,6 +6,14 @@
 
 [게임 소스](tetris.c) · [빌드 설정](makefile)
 
+## 실제 실행 GIF
+
+![C 테트리스 게임 시작, 조작, 종료와 기록 조회](docs/images/tetris-console-demo.gif)
+
+게임 시작 → 이름 입력 → 이동·회전·즉시 낙하 → 게임 종료 → 기록 조회 흐름입니다. 원본 `tetris.c`를 Windows에서 컴파일하고, 실제 콘솔 출력과 키 입력을 16:9 GIF로 정리했습니다.
+
+[빌드·캡처 환경](docs/demo-capture.md)
+
 ## 주요 기능
 
 | 기능 | 구현 내용 |
