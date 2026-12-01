@@ -1,6 +1,6 @@
-# Text Tetris in C
+# C 콘솔 테트리스
 
-**C로 구현한 콘솔 테트리스입니다.** 블록 이동·회전·낙하, 충돌 검사, 줄 삭제, 점수·레벨 계산과 게임 기록 조회를 구현했습니다.
+블록 이동·회전·낙하, 충돌 검사, 줄 삭제, 점수·레벨 계산과 게임 기록 조회를 구현했습니다.
 
 `C11` · `GCC / Clang` · `Console I/O` · `Linked List`
 
@@ -8,7 +8,7 @@
 
 ## 실제 실행 GIF
 
-![C 테트리스 게임 시작, 조작, 종료와 기록 조회](docs/images/tetris-console-demo.gif)
+<a href="docs/images/tetris-console-demo.gif"><img src="docs/images/tetris-console-demo.gif" width="720" alt="C 테트리스 게임 시작, 조작, 종료와 기록 조회"></a>
 
 게임 시작 → 이름 입력 → 이동·회전·즉시 낙하 → 게임 종료 → 기록 조회 흐름입니다. 원본 `tetris.c`를 Windows에서 컴파일하고, 실제 콘솔 출력과 키 입력을 16:9 GIF로 정리했습니다.
 
