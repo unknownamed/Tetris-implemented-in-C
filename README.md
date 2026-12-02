@@ -10,6 +10,8 @@
 
 <a href="docs/images/tetris-console-demo.gif"><img src="docs/images/tetris-console-demo.gif" width="720" alt="C 테트리스 게임 시작, 조작, 종료와 기록 조회"></a>
 
+[시연 영상 재생](docs/demo/playback.mp4)
+
 게임 시작 → 이름 입력 → 이동·회전·즉시 낙하 → 게임 종료 → 기록 조회 흐름입니다. 원본 `tetris.c`를 Windows에서 컴파일하고, 실제 콘솔 출력과 키 입력을 16:9 GIF로 정리했습니다.
 
 [빌드·캡처 환경](docs/demo-capture.md)
