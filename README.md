@@ -8,7 +8,7 @@
 
 ## 실제 실행 GIF
 
-<a href="https://cdn.jsdelivr.net/gh/unknownamed/Tetris-implemented-in-C@3f65a093456ca9ddb2f414b21ecda13491417ba6/docs/demo/playback.mp4"><img src="docs/images/tetris-console-demo.gif" width="720" alt="C 테트리스 게임 시작, 조작, 종료와 기록 조회"></a>
+<img src="docs/images/tetris-console-demo.gif" width="720" alt="C 테트리스 게임 시작, 조작, 종료와 기록 조회">
 
 [시연 영상 재생](https://cdn.jsdelivr.net/gh/unknownamed/Tetris-implemented-in-C@3f65a093456ca9ddb2f414b21ecda13491417ba6/docs/demo/playback.mp4)
 
