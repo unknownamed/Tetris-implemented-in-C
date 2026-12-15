@@ -4,7 +4,7 @@
 
 <img src="docs/images/tetris-console-demo.gif" width="720" alt="게임 시작, 이름 입력, 이동·회전·즉시 낙하, 줄 삭제와 점수 증가, 게임 종료, 기록 조회까지의 콘솔 화면">
 
-[시연 영상 재생](https://cdn.jsdelivr.net/gh/unknownamed/Tetris-implemented-in-C@3f65a093456ca9ddb2f414b21ecda13491417ba6/docs/demo/playback.mp4) · 이 저장소의 `tetris.c`를 WSL Ubuntu의 GCC로 컴파일해 실제 콘솔 출력과 키 입력으로 만든 화면입니다. ([만든 방법](docs/demo-capture.md))
+[시연 영상 재생](https://cdn.jsdelivr.net/gh/unknownamed/Tetris-implemented-in-C@a81b7e107fd570ff1735db3b05ffd04d047a34e0/docs/demo/playback.mp4) · 이 저장소의 `tetris.c`를 WSL Ubuntu의 GCC로 컴파일해 실제 콘솔 출력과 키 입력으로 만든 화면입니다. ([만든 방법](docs/demo-capture.md))
 
 `C11` · `GCC / Clang` · `Makefile` · `GitHub Actions` · `Linked List`
 
